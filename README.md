@@ -1,10 +1,6 @@
 <div align="center">
 
-# Xozid
-
-### Cybersecurity Researcher | Ethical Hacker
-
-**Exploring security. Building safer systems.**
+<img src="./assets/security-terminal.svg" alt="Welcome to Xozid's cybersecurity profile" width="100%">
 
 <img src="https://img.shields.io/badge/Focus-Security%20Research-0A66C2?style=for-the-badge" alt="Security research">
 <img src="https://img.shields.io/badge/Focus-Application%20Security-2F855A?style=for-the-badge" alt="Application security">
@@ -30,16 +26,6 @@ I explore offensive and defensive security to understand how systems fail and ho
 ## Principles
 
 I test systems only with explicit authorization and within an agreed scope. I respect privacy, protect sensitive information, and handle findings responsibly.
-
-## GitHub
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=anissecurity&show_icons=true&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 <div align="center">
 
