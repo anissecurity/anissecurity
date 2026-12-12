@@ -28,6 +28,18 @@ I explore offensive and defensive security to understand how systems fail and ho
 
 </div>
 
+## Now Playing
+
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=u0Riy2fTBvU">
+  <img src="https://img.youtube.com/vi/u0Riy2fTBvU/mqdefault.jpg" alt="You Are Solving The Impossible - Interstellar Soundtrack" width="480">
+</a>
+
+**[You Are Solving The Impossible | Interstellar Soundtrack](https://www.youtube.com/watch?v=u0Riy2fTBvU)**
+
+</div>
+
 ## Principles
 
 I test systems only with explicit authorization and within an agreed scope. I respect privacy, protect sensitive information, and handle findings responsibly.
