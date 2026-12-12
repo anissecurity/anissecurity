@@ -2,24 +2,29 @@
 
 <img src="./assets/xorzid-security.gif" alt="Animated terminal introduction to Xorzid, cybersecurity researcher and ethical hacker" width="100%">
 
-<img src="https://img.shields.io/badge/Focus-Security%20Research-0A66C2?style=for-the-badge" alt="Security research">
-<img src="https://img.shields.io/badge/Focus-Application%20Security-2F855A?style=for-the-badge" alt="Application security">
-<img src="https://img.shields.io/badge/Focus-Responsible%20Disclosure-805AD5?style=for-the-badge" alt="Responsible disclosure">
-
 </div>
 
 ## About Me
 
 I explore offensive and defensive security to understand how systems fail and how to make them more resilient. My interests include authorized security testing, application and network security, vulnerability research, and hands-on learning through labs and CTFs.
 
-## Security Interests
+## Security Focus
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Web%20%26%20Application%20Security-111827?style=for-the-badge" alt="Web and application security">
-<img src="https://img.shields.io/badge/Network%20Security-111827?style=for-the-badge" alt="Network security">
-<img src="https://img.shields.io/badge/Vulnerability%20Research-111827?style=for-the-badge" alt="Vulnerability research">
-<img src="https://img.shields.io/badge/CTFs%20%26%20Security%20Labs-111827?style=for-the-badge" alt="CTFs and security labs">
+<img src="https://img.shields.io/badge/Authorized%20Testing-246B72?style=for-the-badge" alt="Authorized security testing">
+<img src="https://img.shields.io/badge/Application%20Security-315A9B?style=for-the-badge" alt="Application security">
+<img src="https://img.shields.io/badge/Network%20Security-3A6B4D?style=for-the-badge" alt="Network security">
+<img src="https://img.shields.io/badge/Vulnerability%20Research-6A4D85?style=for-the-badge" alt="Vulnerability research">
+<img src="https://img.shields.io/badge/CTFs%20%26%20Labs-9B5B36?style=for-the-badge" alt="CTFs and security labs">
+
+</div>
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=anissecurity&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff" alt="Xorzid's GitHub statistics">
 
 </div>
 
