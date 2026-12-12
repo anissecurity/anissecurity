@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/xozid-security.gif" alt="Animated terminal introduction to Xozid, cybersecurity researcher and ethical hacker" width="100%">
+<img src="./assets/xorzid-security.gif" alt="Animated terminal introduction to Xorzid, cybersecurity researcher and ethical hacker" width="100%">
 
 <img src="https://img.shields.io/badge/Focus-Security%20Research-0A66C2?style=for-the-badge" alt="Security research">
 <img src="https://img.shields.io/badge/Focus-Application%20Security-2F855A?style=for-the-badge" alt="Application security">
